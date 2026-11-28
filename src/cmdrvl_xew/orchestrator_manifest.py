@@ -126,7 +126,7 @@ def manifest_from_orchestrator(
 
 
 def _query_orchestrator(query: str, *, tenant: str, cmdrvl_project: Path | None) -> tuple[dict[str, Any], str]:
-    project = cmdrvl_project or Path("/Users/zac/Source/cmdrvl/cmdrvl-cli")
+    project = cmdrvl_project or Path.home() / "Source" / "cmdrvl" / "cmdrvl-cli"
     cmd = [
         "uv",
         "run",
