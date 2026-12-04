@@ -508,6 +508,12 @@ Next steps (v1):
 - Add deterministic truncation/capping rules for large instance lists.
 - Exercise the operator-facing P009 runbook against a real cached corpus slice and keep the synthetic fallback current.
 
+## Related CMD+RVL tools & MCPs
+
+- **Local verification spine:** Pair `cmdrvl-xew` with open-source [`redline`](https://cmdrvl.com/tools/redline/), [`verify`](https://cmdrvl.com/tools/verify/), [`canon`](https://cmdrvl.com/tools/canon/), and [`pack`](https://cmdrvl.com/tools/pack/) ([all 17 interactive browser demos](https://cmdrvl.com/tools/)).
+- **Hosted SEC & XBRL companions:** For filing discovery, filing-finding lookups, or pre-baked XBRL-vs-HTML discrepancy packs over HTTP, see keyed [**EDGAR MCP**](https://cmdrvl.com/tools/edgar/), keyed [**Vigil MCP**](https://cmdrvl.com/tools/vigil/), keyed [**Evidence MCP**](https://cmdrvl.com/tools/evidence/), and the pay-per-call [**x402 Evidence Pack API**](https://cmdrvl.com/x402/) ([full MCP catalog](https://cmdrvl.com/mcp-servers/)).
+- **Deep dive:** Read [AI Needs More Structure](https://cmdrvl.com/blog/ai-needs-more-structure/) for an interactive Rust WASM walkthrough of XBRL tagging bugs (including 1,000x `scale="0"` errors) and offline evidence packs.
+
 ## License
 
 MIT
